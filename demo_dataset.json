@@ -1,0 +1,70 @@
+{
+  "business": {
+    "name": "UrbanThread",
+    "industry": "Fashion & Streetwear Apparel",
+    "website": "https://urbanthread.store",
+    "description": "Modern sustainable urban apparel brand designed for streetwear aesthetics."
+  },
+  "platforms": [
+    { "id": 1, "name": "Instagram" },
+    { "id": 2, "name": "TikTok" },
+    { "id": 3, "name": "X" },
+    { "id": 4, "name": "Facebook" },
+    { "id": 5, "name": "YouTube" }
+  ],
+  "products": [
+    { "id": 1, "name": "Heavyweight Oversized Hoodie", "category": "Hoodies", "price": 78.00 },
+    { "id": 2, "name": "Vintage Washed Relaxed Jeans", "category": "Jeans", "price": 95.00 },
+    { "id": 3, "name": "Essential Supima Crewneck Tee", "category": "T-Shirts", "price": 34.00 },
+    { "id": 4, "name": "Waterproof Commuter Bomber Jacket", "category": "Jackets", "price": 135.00 },
+    { "id": 5, "name": "Minimalist Linen Midi Dress", "category": "Dresses", "price": 89.00 },
+    { "id": 6, "name": "Retro Streetwear High-Top Sneakers", "category": "Shoes", "price": 120.00 },
+    { "id": 7, "name": "Corduroy Workwear Overshirt", "category": "Jackets", "price": 82.00 },
+    { "id": 8, "name": "Acid Wash Graphic Streetwear Tee", "category": "T-Shirts", "price": 38.00 },
+    { "id": 9, "name": "Utility Tactical Cargo Pants", "category": "Jeans", "price": 88.00 },
+    { "id": 10, "name": "Chunky Knit Wool Turtleneck", "category": "Hoodies", "price": 110.00 }
+  ],
+  "mentions": [
+    { "id": 1, "platform": "Instagram", "customer": "alex_rivers", "comment": "Absolutely love the quality of this heavyweight hoodie! Thickest fabric I have ever owned.", "sentiment": "positive", "score": 0.92, "product": "Heavyweight Oversized Hoodie", "date": "2026-08-21" },
+    { "id": 2, "platform": "Instagram", "customer": "clara_style", "comment": "Does the hoodie run oversized or true to size? Wondering if I should size down.", "sentiment": "neutral", "score": 0.05, "product": "Heavyweight Oversized Hoodie", "date": "2026-08-21" },
+    { "id": 3, "platform": "Instagram", "customer": "dave_m", "comment": "Shipping took almost two weeks to Chicago, really frustrated with courier updates.", "sentiment": "negative", "score": -0.78, "product": "Heavyweight Oversized Hoodie", "date": "2026-08-20" },
+    { "id": 4, "platform": "X", "customer": "jordan_k", "comment": "UrbanThread hoodies are unmatched in warmth and structure. 10/10.", "sentiment": "positive", "score": 0.95, "product": "Heavyweight Oversized Hoodie", "date": "2026-08-20" },
+    { "id": 5, "platform": "TikTok", "customer": "hype_beast99", "comment": "When are you restocking the charcoal gray hoodie in size XL??", "sentiment": "neutral", "score": 0.00, "product": "Heavyweight Oversized Hoodie", "date": "2026-08-19" },
+    { "id": 6, "platform": "Instagram", "customer": "sarah_denim", "comment": "The denim feels premium and fits perfectly around the waist. Highly recommended!", "sentiment": "positive", "score": 0.91, "product": "Vintage Washed Relaxed Jeans", "date": "2026-08-19" },
+    { "id": 7, "platform": "Facebook", "customer": "patricia_h", "comment": "The jeans looked much darker in the photos than what arrived.", "sentiment": "negative", "score": -0.65, "product": "Vintage Washed Relaxed Jeans", "date": "2026-08-18" },
+    { "id": 8, "platform": "TikTok", "customer": "chloe_v", "comment": "Obsessed with the wash on these jeans! Got compliments all day.", "sentiment": "positive", "score": 0.94, "product": "Vintage Washed Relaxed Jeans", "date": "2026-08-18" },
+    { "id": 9, "platform": "X", "customer": "maya_z", "comment": "Button fell off the jeans on day two. Quality control needs work.", "sentiment": "negative", "score": -0.85, "product": "Vintage Washed Relaxed Jeans", "date": "2026-08-17" },
+    { "id": 10, "platform": "TikTok", "customer": "sofia_couture", "comment": "The linen dress is stunning! Drapes so beautifully and keeps me cool in summer.", "sentiment": "positive", "score": 0.96, "product": "Minimalist Linen Midi Dress", "date": "2026-08-17" },
+    { "id": 11, "platform": "Instagram", "customer": "anna_k", "comment": "Fabric was slightly see-through under bright sunlight. Had to wear a slip.", "sentiment": "negative", "score": -0.58, "product": "Minimalist Linen Midi Dress", "date": "2026-08-16" },
+    { "id": 12, "platform": "X", "customer": "tech_guy_dan", "comment": "Supima cotton tee holds its collar shape wash after wash. Huge fan.", "sentiment": "positive", "score": 0.89, "product": "Essential Supima Crewneck Tee", "date": "2026-08-16" },
+    { "id": 13, "platform": "Instagram", "customer": "kevin_s", "comment": "Shrank in the dryer even though label said pre-shrunk.", "sentiment": "negative", "score": -0.74, "product": "Essential Supima Crewneck Tee", "date": "2026-08-15" },
+    { "id": 14, "platform": "YouTube", "customer": "fashion_review_hq", "comment": "In-depth review: Supima cotton tees are worth the $34 price tag.", "sentiment": "positive", "score": 0.85, "product": "Essential Supima Crewneck Tee", "date": "2026-08-15" },
+    { "id": 15, "platform": "Facebook", "customer": "biker_dan", "comment": "Wore the Commuter Bomber Jacket in heavy rain, water beaded right off. Outstanding!", "sentiment": "positive", "score": 0.94, "product": "Waterproof Commuter Bomber Jacket", "date": "2026-08-14" },
+    { "id": 16, "platform": "X", "customer": "steve_p", "comment": "Zipper snagged on inner fabric within 3 days. Expected better for $135.", "sentiment": "negative", "score": -0.82, "product": "Waterproof Commuter Bomber Jacket", "date": "2026-08-14" },
+    { "id": 17, "platform": "YouTube", "customer": "kicks_daily", "comment": "The vegan leather on these high-tops feels surprisingly soft and premium.", "sentiment": "positive", "score": 0.91, "product": "Retro Streetwear High-Top Sneakers", "date": "2026-08-13" },
+    { "id": 18, "platform": "Instagram", "customer": "anthony_w", "comment": "Sole started squeaking on hardwood floors after a week.", "sentiment": "negative", "score": -0.62, "product": "Retro Streetwear High-Top Sneakers", "date": "2026-08-13" },
+    { "id": 19, "platform": "Instagram", "customer": "vince_cord", "comment": "The corduroy overshirt in Tobacco is pure perfection. Perfect layering piece.", "sentiment": "positive", "score": 0.95, "product": "Corduroy Workwear Overshirt", "date": "2026-08-12" },
+    { "id": 20, "platform": "TikTok", "customer": "brett_h", "comment": "One of the sleeve buttons arrived cracked in half.", "sentiment": "negative", "score": -0.76, "product": "Corduroy Workwear Overshirt", "date": "2026-08-12" },
+    { "id": 21, "platform": "Instagram", "customer": "marcus_cargo", "comment": "Utility Cargo pants are peak streetwear aesthetics. Pockets are deep and practical.", "sentiment": "positive", "score": 0.93, "product": "Utility Tactical Cargo Pants", "date": "2026-08-11" },
+    { "id": 22, "platform": "X", "customer": "alina_m", "comment": "Customer service responded within 15 minutes and replaced my lost package!", "sentiment": "positive", "score": 0.96, "product": "Heavyweight Oversized Hoodie", "date": "2026-08-11" },
+    { "id": 23, "platform": "TikTok", "customer": "durability_test", "comment": "30 wash test proven! Hoodie and jeans hold color and structure.", "sentiment": "positive", "score": 0.97, "product": "Heavyweight Oversized Hoodie", "date": "2026-08-10" },
+    { "id": 24, "platform": "Instagram", "customer": "amber_knit", "comment": "Merino wool turtleneck looks ultra cozy. Will there be a black option?", "sentiment": "neutral", "score": 0.30, "product": "Chunky Knit Wool Turtleneck", "date": "2026-08-10" },
+    { "id": 25, "platform": "X", "customer": "midwest_shopper", "comment": "Thank you for upgrading my shipping to express! Arrived today.", "sentiment": "positive", "score": 0.94, "product": "Heavyweight Oversized Hoodie", "date": "2026-08-09" }
+  ],
+  "top_topics": {
+    "praise": [
+      { "keyword": "hoodie quality", "mentions": 32 },
+      { "keyword": "heavyweight fabric", "mentions": 28 },
+      { "keyword": "perfect fit", "mentions": 24 },
+      { "keyword": "fast delivery", "mentions": 19 },
+      { "keyword": "soft supima cotton", "mentions": 18 }
+    ],
+    "complaints": [
+      { "keyword": "shipping delays", "mentions": 14 },
+      { "keyword": "sizing discrepancy", "mentions": 9 },
+      { "keyword": "color difference", "mentions": 6 },
+      { "keyword": "zipper snag", "mentions": 5 },
+      { "keyword": "cracked button", "mentions": 3 }
+    ]
+  }
+}

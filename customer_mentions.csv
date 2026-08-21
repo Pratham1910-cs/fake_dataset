@@ -1,0 +1,26 @@
+id,platform,customer,comment,sentiment,sentiment_score,product,date
+1,Instagram,alex_rivers,"Absolutely love the quality of this heavyweight hoodie! Thickest fabric I have ever owned.",positive,0.92,Heavyweight Oversized Hoodie,2026-08-21
+2,Instagram,clara_style,"Does the hoodie run oversized or true to size? Wondering if I should size down.",neutral,0.05,Heavyweight Oversized Hoodie,2026-08-21
+3,Instagram,dave_m,"Shipping took almost two weeks to Chicago, really frustrated with courier updates.",negative,-0.78,Heavyweight Oversized Hoodie,2026-08-20
+4,X,jordan_k,"UrbanThread hoodies are unmatched in warmth and structure. 10/10.",positive,0.95,Heavyweight Oversized Hoodie,2026-08-20
+5,TikTok,hype_beast99,"When are you restocking the charcoal gray hoodie in size XL??",neutral,0.00,Heavyweight Oversized Hoodie,2026-08-19
+6,Instagram,sarah_denim,"The denim feels premium and fits perfectly around the waist. Highly recommended!",positive,0.91,Vintage Washed Relaxed Jeans,2026-08-19
+7,Facebook,patricia_h,"The jeans looked much darker in the photos than what arrived.",negative,-0.65,Vintage Washed Relaxed Jeans,2026-08-18
+8,TikTok,chloe_v,"Obsessed with the wash on these jeans! Got compliments all day.",positive,0.94,Vintage Washed Relaxed Jeans,2026-08-18
+9,X,maya_z,"Button fell off the jeans on day two. Quality control needs work.",negative,-0.85,Vintage Washed Relaxed Jeans,2026-08-17
+10,TikTok,sofia_couture,"The linen dress is stunning! Drapes so beautifully and keeps me cool in summer.",positive,0.96,Minimalist Linen Midi Dress,2026-08-17
+11,Instagram,anna_k,"Fabric was slightly see-through under bright sunlight. Had to wear a slip.",negative,-0.58,Minimalist Linen Midi Dress,2026-08-16
+12,X,tech_guy_dan,"Supima cotton tee holds its collar shape wash after wash. Huge fan.",positive,0.89,Essential Supima Crewneck Tee,2026-08-16
+13,Instagram,kevin_s,"Shrank in the dryer even though label said pre-shrunk.",negative,-0.74,Essential Supima Crewneck Tee,2026-08-15
+14,YouTube,fashion_review_hq,"In-depth review: Supima cotton tees are worth the $34 price tag.",positive,0.85,Essential Supima Crewneck Tee,2026-08-15
+15,Facebook,biker_dan,"Wore the Commuter Bomber Jacket in heavy rain, water beaded right off. Outstanding!",positive,0.94,Waterproof Commuter Bomber Jacket,2026-08-14
+16,X,steve_p,"Zipper snagged on inner fabric within 3 days. Expected better for $135.",negative,-0.82,Waterproof Commuter Bomber Jacket,2026-08-14
+17,YouTube,kicks_daily,"The vegan leather on these high-tops feels surprisingly soft and premium.",positive,0.91,Retro Streetwear High-Top Sneakers,2026-08-13
+18,Instagram,anthony_w,"Sole started squeaking on hardwood floors after a week.",negative,-0.62,Retro Streetwear High-Top Sneakers,2026-08-13
+19,Instagram,vince_cord,"The corduroy overshirt in Tobacco is pure perfection. Perfect layering piece.",positive,0.95,Corduroy Workwear Overshirt,2026-08-12
+20,TikTok,brett_h,"One of the sleeve buttons arrived cracked in half.",negative,-0.76,Corduroy Workwear Overshirt,2026-08-12
+21,Instagram,marcus_cargo,"Utility Cargo pants are peak streetwear aesthetics. Pockets are deep and practical.",positive,0.93,Utility Tactical Cargo Pants,2026-08-11
+22,X,alina_m,"Customer service responded within 15 minutes and replaced my lost package!",positive,0.96,Heavyweight Oversized Hoodie,2026-08-11
+23,TikTok,durability_test,"30 wash test proven! Hoodie and jeans hold color and structure.",positive,0.97,Heavyweight Oversized Hoodie,2026-08-10
+24,Instagram,amber_knit,"Merino wool turtleneck looks ultra cozy. Will there be a black option?",neutral,0.30,Chunky Knit Wool Turtleneck,2026-08-10
+25,X,midwest_shopper,"Thank you for upgrading my shipping to express! Arrived today.",positive,0.94,Heavyweight Oversized Hoodie,2026-08-09
